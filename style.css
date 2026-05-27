@@ -1,0 +1,14 @@
+.container {
+            display: flex;
+            align-items: flex-start; /* alinha topo da imagem com o topo da lista */
+            gap: 1rem;               /* espaço entre imagem e lista */
+        }
+        .container img {
+            max-width: 300px; /* ajuste conforme precisar */
+            height: auto;
+            display: block;
+        }
+        .minha-lista {
+            margin: 0;
+            padding-left: 1rem; /* mantém marcador visível */
+        }
